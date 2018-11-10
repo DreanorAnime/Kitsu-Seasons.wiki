@@ -1,4 +1,5 @@
 **1.1.56 - Initial release**
+
 Bug Fixes
 - Fixed duplicate entries on reload bug
 
@@ -7,4 +8,5 @@ New
 - You can now save anime to your planned list
 
 **1.0.50 - Initial release**
+
 - Initial release
