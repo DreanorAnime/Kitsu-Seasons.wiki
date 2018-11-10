@@ -1,4 +1,4 @@
-**1.1.56 - Initial release**
+**1.1.56 - Save all the things!**
 
 Bug Fixes
 - Fixed duplicate entries on reload bug
