@@ -1,3 +1,9 @@
+**1.2.0 - Actual filters**
+New
+- Filter all the seasons by Name, Type, Status or Age Rating
+- Semantic Versioning
+
+___
 **1.1.56 - Save all the things!**
 
 Bug Fixes
