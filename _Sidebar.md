@@ -1,1 +1,2 @@
-Group on Kitsu: [https://kitsu.io/groups/kitsu-seasons](Kitsu Seasons)
+Group on Kitsu: 
+[Kitsu Seasons](https://kitsu.io/groups/kitsu-seasons)
