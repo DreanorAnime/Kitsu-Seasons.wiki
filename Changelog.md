@@ -1,3 +1,10 @@
+**1.3.0 - More details**
+
+New
+- Anime detail window (opens with double click on any anime poster)
+- Include/Exclude nsfw anime from results
+
+___
 **1.2.0 - Filter all the things**
 
 New
