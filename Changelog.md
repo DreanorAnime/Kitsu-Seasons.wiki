@@ -1,3 +1,14 @@
+**1.3.2 - Sorting**
+New
+- Sorting by Start/End Date
+- End Date guessing for empty Dates
+
+___
+**1.3.1 - Bug fixes**
+Bug fixes
+- Fixed a crash if there is no image available
+
+___
 **1.3.0 - More details**
 
 New
