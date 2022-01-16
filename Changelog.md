@@ -1,3 +1,19 @@
+**1.4.0**
+New
+- Sorting by Score
+- Display entire year
+
+Bug Fixes
+- Fail-safe for various possible exceptions
+- Placeholder images didn't show up
+- Fixed NSFW filter scuff
+
+___
+**1.3.3**
+Bug fixes
+- Fixed a crash when a deleted entry was found
+
+___
 **1.3.2 - Sorting**
 
 New
