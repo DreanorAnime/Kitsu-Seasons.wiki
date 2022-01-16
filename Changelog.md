@@ -1,4 +1,5 @@
 **1.4.0**
+
 New
 - Sorting by Score
 - Display entire year
@@ -10,6 +11,7 @@ Bug Fixes
 
 ___
 **1.3.3**
+
 Bug fixes
 - Fixed a crash when a deleted entry was found
 
